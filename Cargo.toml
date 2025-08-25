@@ -1,0 +1,11 @@
+[package]
+name = "MonitorChangeTool"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+clap = { version = "4.5.45", features = ["derive"] }
+hyprland = "0.3.13"
+regex = "1.11.1"
+serde = "1.0.219"
+which = "8.0.0"
